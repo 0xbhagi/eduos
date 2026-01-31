@@ -1,0 +1,7 @@
+{
+  "name": "EduOS AI",
+  "description": "A premium AI-powered study and life-goal ecosystem for personalized learning roadmaps, resources, and community collaboration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
